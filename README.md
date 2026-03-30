@@ -1,36 +1,32 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+Task Manager Dashboard
 
-## Getting Started
+A full-stack Task Management Dashboard built with **Next.js**, **TypeScript**, **Tailwind CSS**, **Docker**, and a **FastAPI** REST backend. This application allows authenticated users to create, manage, and track tasks through a clean, responsive interface.
 
-First, run the development server:
+## 🚀 Features
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+* **User Authentication**: Secure signup and login using JWT (JSON Web Tokens).
+* **Task Management**: Create tasks with titles and detailed descriptions.
+* **Status Tracking**: Interactive toggle to mark tasks as "Pending" or "Completed."
+* **Inline Editing**: Update task titles and descriptions directly on the card.
+* **Responsive UI**: Optimized for desktop, tablet, and mobile views.
+* **Robust State Handling**: Integrated loading spinners and API error notifications.
+* **Dockerized**: Simplified development environment using Docker Compose.
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+---
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## 🛠 Tech Stack
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+### Frontend
+* **Framework**: Next.js (App Router)
+* **Language**: TypeScript
+* **Styling**: Tailwind CSS
 
-## Learn More
+### Backend API
+* **Architecture**: REST API
+* **Auth**: JWT (Stateless)
+* **Operations**: Full CRUD (Create, Read, Update, Delete)
 
-To learn more about Next.js, take a look at the following resources:
+### Dev Environment
+* **Containerization**: Docker & Docker Compose
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+---
